@@ -1565,3 +1565,11 @@ img.svc-ico { width: 56px; height: 56px; margin-bottom: 18px; display: block; }
 /* service icons in the dropdown + drawer list */
 .sub-menu a, .drawer-sub-list a { display: flex !important; align-items: center; gap: 12px; }
 .sub-menu a img, .drawer-sub-list a img { width: 22px; height: 22px; flex: none; }
+
+/* "מפת אתר" heading above all footer columns */
+.site-footer { padding-top: 56px; }
+.footer-sitemap-title {
+  font-size: 24px; font-weight: 800; color: var(--ink);
+  margin: 0 0 28px; padding-bottom: 14px; border-bottom: 1px solid var(--line);
+}
+.footer-sitemap-title { text-align: center; }

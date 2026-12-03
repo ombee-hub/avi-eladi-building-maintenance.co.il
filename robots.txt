@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://avi-eladi-building-maintenance.co.il/sitemap.xml
