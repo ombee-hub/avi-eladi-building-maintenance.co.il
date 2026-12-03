@@ -29,6 +29,29 @@
     });
   }
 
+  // Services dropdown (header): button toggles, Esc / outside click closes
+  document.querySelectorAll('.has-sub').forEach(function (item) {
+    var btn = item.querySelector('.sub-toggle');
+    if (!btn) return;
+    function set(open) { item.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); btn.setAttribute('aria-label', open ? 'סגירת תפריט השירותים' : 'פתיחת תפריט השירותים'); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!item.classList.contains('open')); });
+    document.addEventListener('click', function (e) { if (!item.contains(e.target)) set(false); });
+    item.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); btn.focus(); } });
+  });
+
+  // Services list inside the mobile drawer
+  document.querySelectorAll('.drawer-sub').forEach(function (sub) {
+    var btn = sub.querySelector('.drawer-sub-toggle'), list = sub.querySelector('.drawer-sub-list');
+    if (!btn || !list) return;
+    btn.addEventListener('click', function () {
+      var open = !sub.classList.contains('open');
+      sub.classList.toggle('open', open);
+      list.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.setAttribute('aria-label', open ? 'סגירת רשימת השירותים' : 'פתיחת רשימת השירותים');
+    });
+  });
+
   // Reveal on scroll
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {

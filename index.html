@@ -23,7 +23,7 @@
     "telephone": ["+972-58-585-5678", "+972-2-996-8687"],
     "email": "avieladi383@gmail.com",
     "areaServed": "מודיעין",
-    "address": { "@type": "PostalAddress", "addressLocality": "מודיעין", "addressCountry": "IL" },
+    "address": { "@type": "PostalAddress", "streetAddress": "עמנואל זיסמן 15", "addressLocality": "ירושלים", "addressCountry": "IL" },
     "image": "images/logo-avieladi.webp"
   }
   </script>
@@ -40,7 +40,21 @@
       </a>
       <nav class="nav" aria-label="ניווט ראשי">
         <a href="about.html">אודות</a>
-        <a href="services.html">שירותי ניהול ואחזקת מבנים</a>
+        <div class="nav-item has-sub">
+          <a href="services.html">שירותי ניהול ואחזקת מבנים</a>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-services" aria-label="פתיחת תפריט השירותים"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="sub-menu" id="sub-services">
+            <a href="building-management.html">ניהול בנייני מגורים</a>
+            <a href="maintenance.html">תחזוקה שוטפת ומונעת</a>
+            <a href="cleaning.html">שירותי ניקיון</a>
+            <a href="electrical-plumbing.html">טיפול במערכות חשמל ואינסטלציה</a>
+            <a href="elevators-generators.html">תיאום תחזוקת מעליות וגנרטורים</a>
+            <a href="roof-waterproofing.html">איטום גגות</a>
+            <a href="swimming-pools.html">תפעול בריכות שחייה</a>
+            <a href="suppliers-management.html">ניהול ספקים ובעלי מקצוע</a>
+            <a href="building-finances.html">ניהול כספי הבניין</a>
+          </div>
+        </div>
         <a href="buildings.html">הבניינים בניהולנו</a>
         <a href="testimonials.html">המלצות לקוחות</a>
       </nav>
@@ -59,7 +73,23 @@
     </div>
     <nav class="drawer-nav" aria-label="ניווט ראשי">
         <a href="about.html">אודות</a>
-        <a href="services.html">שירותי ניהול ואחזקת מבנים</a>
+        <div class="drawer-sub">
+          <div class="drawer-sub-head">
+            <a href="services.html">שירותי ניהול ואחזקת מבנים</a>
+            <button class="drawer-sub-toggle" type="button" aria-expanded="false" aria-controls="drawer-sub-services" aria-label="פתיחת רשימת השירותים"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          </div>
+          <div class="drawer-sub-list" id="drawer-sub-services" hidden>
+            <a href="building-management.html">ניהול בנייני מגורים</a>
+            <a href="maintenance.html">תחזוקה שוטפת ומונעת</a>
+            <a href="cleaning.html">שירותי ניקיון</a>
+            <a href="electrical-plumbing.html">טיפול במערכות חשמל ואינסטלציה</a>
+            <a href="elevators-generators.html">תיאום תחזוקת מעליות וגנרטורים</a>
+            <a href="roof-waterproofing.html">איטום גגות</a>
+            <a href="swimming-pools.html">תפעול בריכות שחייה</a>
+            <a href="suppliers-management.html">ניהול ספקים ובעלי מקצוע</a>
+            <a href="building-finances.html">ניהול כספי הבניין</a>
+          </div>
+        </div>
         <a href="buildings.html">הבניינים בניהולנו</a>
         <a href="testimonials.html">המלצות לקוחות</a>
         <a href="contact.html">יצירת קשר</a>
@@ -75,7 +105,6 @@
       <div class="hero-stripes" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow reveal">ניהול ואחזקת בנייני מגורים</p>
           <h1 class="reveal">
             <span>ניהול מקצועי.</span>
             <span>תחזוקה איכותית.</span>
@@ -105,13 +134,12 @@
     <section class="section about">
       <div class="container about-grid">
         <div class="about-title reveal">
-          <p class="eyebrow">מי אנחנו</p>
           <h2>בניין מנוהל היטב<br>מתחיל באדם שאכפת לו</h2>
         </div>
         <div class="about-text reveal">
           <p><strong>אבי אלעדי – ניהול ואחזקת מבנים</strong> מתמחה בניהול ואחזקת בנייני מגורים, ומציעה מעטפת שירותים מקיפה לניהול שוטף, תחזוקה מקצועית ושמירה על איכות החיים של הדיירים.</p>
           <p>החברה פועלת מתוך מחויבות לאמינות, הוגנות, שקיפות מלאה ואחריות אישית, תוך התאמת השירות לצרכים הייחודיים של כל בניין.</p>
-          <a href="about.html" class="btn btn-outline about-btn">עוד עלינו</a>
+          <a href="about.html" class="btn btn-outline about-btn">קרא/י עוד</a>
         </div>
       </div>
     </section>
@@ -120,7 +148,6 @@
       <div class="container">
         <header class="section-head section-head-row reveal">
           <div>
-            <p class="eyebrow">השירותים שלנו</p>
             <h2>כל מה שהבניין צריך – תחת קורת גג אחת</h2>
           </div>
         </header>
@@ -128,37 +155,37 @@
           <li class="service reveal">
             <span class="num">01</span>
             <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42V14l12-6v34M20 42V8h20v34M4 42h40M26 15h8M26 22h8M26 29h8M12 20h4M12 27h4M12 34h4"/></svg>
-            <h3>ניהול בנייני מגורים</h3>
+            <h3><a href="building-management.html" class="card-link">ניהול בנייני מגורים</a></h3>
             <p>ניהול שוטף ומסודר של הבניין, זמינות לדיירים ומעקב אחר כל מה שקורה בו.</p>
           </li>
           <li class="service reveal">
             <span class="num">02</span>
             <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M29 9a9 9 0 0 0-8.5 12L8 33.5a3.5 3.5 0 0 0 5 5L25.5 26A9 9 0 0 0 37.5 15.5l-5.5 5.5-5-1-1-5 5.5-5.5A9 9 0 0 0 29 9z"/></svg>
-            <h3>תחזוקה שוטפת ומונעת</h3>
+            <h3><a href="maintenance.html" class="card-link">תחזוקה שוטפת ומונעת</a></h3>
             <p>טיפול בתקלות ובדיקות תקופתיות שמונעות בעיות לפני שהן מתחילות.</p>
           </li>
           <li class="service reveal">
             <span class="num">03</span>
             <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 6v14M22 20h16l2 22H20l2-22zM26 30v12M34 30v12M8 14l2 4 4 2-4 2-2 4-2-4-4-2 4-2zM12 34l1.2 2.4L15.6 37.6 13.2 38.8 12 41.2 10.8 38.8 8.4 37.6 10.8 36.4z"/></svg>
-            <h3>שירותי ניקיון</h3>
+            <h3><a href="cleaning.html" class="card-link">שירותי ניקיון</a></h3>
             <p>ניקיון קבוע ויסודי של השטחים המשותפים – לובי, חדרי מדרגות וחניונים.</p>
           </li>
           <li class="service reveal">
             <span class="num">04</span>
             <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M26 4L12 27h11l-3 17 16-24H25l3-16z"/></svg>
-            <h3>טיפול במערכות חשמל ואינסטלציה</h3>
+            <h3><a href="electrical-plumbing.html" class="card-link">טיפול במערכות חשמל ואינסטלציה</a></h3>
             <p>טיפול מקצועי במערכות החשמל והאינסטלציה של הבניין על ידי בעלי מקצוע מוסמכים.</p>
           </li>
           <li class="service reveal">
             <span class="num">05</span>
             <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 4h24v40H12zM24 4v40M17 18l3-4 3 4M25 30l3 4 3-4"/></svg>
-            <h3>תיאום תחזוקת מעליות וגנרטורים</h3>
+            <h3><a href="elevators-generators.html" class="card-link">תיאום תחזוקת מעליות וגנרטורים</a></h3>
             <p>תיאום תחזוקה ובדיקות תקופתיות למעליות ולגנרטורים מול החברות המטפלות.</p>
           </li>
           <li class="service reveal">
             <span class="num">06</span>
             <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24L24 8l20 16M10 20v22h28V20M24 26c-3 4-5 6.5-5 9a5 5 0 0 0 10 0c0-2.5-2-5-5-9z"/></svg>
-            <h3>איטום גגות</h3>
+            <h3><a href="roof-waterproofing.html" class="card-link">איטום גגות</a></h3>
             <p>איטום ושמירה על הגג מפני חדירת מים – לפני החורף ולאורך כל השנה.</p>
           </li>
         </ul>
@@ -172,7 +199,6 @@
       <div class="container">
         <header class="section-head section-head-row reveal">
           <div>
-            <p class="eyebrow">הבניינים בניהולנו</p>
             <h2>בניינים בניהולנו במודיעין – ברחובות יונה הנביא ועמק האלה</h2>
           </div>
         </header>
@@ -197,7 +223,6 @@
     <section class="section why">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">למה לבחור בנו?</p>
           <h2>חמישה דברים שלא מתפשרים עליהם</h2>
         </header>
         <div class="why-grid">
@@ -233,7 +258,6 @@
     <section class="section home-testimonial">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">המלצות לקוחות</p>
           <h2>מה הדיירים אומרים</h2>
         </header>
         <ul class="t-grid">
@@ -284,17 +308,18 @@
       <div>
         <h4>השירותים שלנו</h4>
         <ul>
-          <li><a href="services.html">ניהול בנייני מגורים</a></li>
-          <li><a href="services.html">תחזוקה שוטפת ומונעת</a></li>
-          <li><a href="services.html">שירותי ניקיון</a></li>
-          <li><a href="services.html">טיפול במערכות חשמל ואינסטלציה</a></li>
-          <li><a href="services.html">תיאום תחזוקת מעליות וגנרטורים</a></li>
-          <li><a href="services.html">איטום גגות</a></li>
+          <li><a href="building-management.html">ניהול בנייני מגורים</a></li>
+          <li><a href="maintenance.html">תחזוקה שוטפת ומונעת</a></li>
+          <li><a href="cleaning.html">שירותי ניקיון</a></li>
+          <li><a href="electrical-plumbing.html">טיפול במערכות חשמל ואינסטלציה</a></li>
+          <li><a href="elevators-generators.html">תיאום תחזוקת מעליות וגנרטורים</a></li>
+          <li><a href="roof-waterproofing.html">איטום גגות</a></li>
         </ul>
       </div>
       <div>
         <h4>יצירת קשר</h4>
         <ul class="footer-contact">
+          <li class="foot-addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><a href="https://www.google.com/maps/search/?api=1&query=%D7%A2%D7%9E%D7%A0%D7%95%D7%90%D7%9C%20%D7%96%D7%99%D7%A1%D7%9E%D7%9F%2015%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" target="_blank" rel="noopener">רחוב עמנואל זיסמן 15, ירושלים</a></li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>נייד: <a href="tel:0585855678" dir="ltr">058-5855678</a></span></li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>משרד: <a href="tel:029968687" dir="ltr">02-996-8687</a></span></li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5.1 8-5.1V7H4zm16 2.8-7.5 4.8a1 1 0 0 1-1 0L4 9.8V17h16V9.8z"/></svg><a href="mailto:avieladi383@gmail.com" dir="ltr">avieladi383@gmail.com</a></li>
