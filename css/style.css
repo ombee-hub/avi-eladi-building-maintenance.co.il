@@ -1573,3 +1573,6 @@ img.svc-ico { width: 56px; height: 56px; margin-bottom: 18px; display: block; }
   margin: 0 0 28px; padding-bottom: 14px; border-bottom: 1px solid var(--line);
 }
 .footer-sitemap-title { text-align: center; }
+
+/* why-us icons are image files (images/why-*.webp, white on the blue section) */
+.why-card img.why-ico { width: 48px; height: 48px; display: block; margin-bottom: 22px; }
