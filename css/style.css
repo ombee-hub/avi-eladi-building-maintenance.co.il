@@ -1555,3 +1555,13 @@ body.has-cookie-banner #a11y-btn { z-index: 99998; }
   .faq summary { font-size: 17px; padding: 16px 18px; }
   .faq details p { padding: 0 18px 18px; }
 }
+
+/* service icons are now image files (images/service-*.webp) */
+img.ico { width: 52px; height: 52px; margin-bottom: 26px; display: block; transition: filter .35s; }
+.service:hover img.ico { filter: brightness(0) invert(1); }
+img.svc-ico { width: 56px; height: 56px; margin-bottom: 18px; display: block; }
+.svc-more-grid img { width: 32px; height: 32px; flex: none; }
+
+/* service icons in the dropdown + drawer list */
+.sub-menu a, .drawer-sub-list a { display: flex !important; align-items: center; gap: 12px; }
+.sub-menu a img, .drawer-sub-list a img { width: 22px; height: 22px; flex: none; }
