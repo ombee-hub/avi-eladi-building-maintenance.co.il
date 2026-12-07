@@ -1613,3 +1613,53 @@ img.svc-ico { width: 56px; height: 56px; margin-bottom: 18px; display: block; }
 @keyframes st-pop { 0% { transform: scale(1); } 45% { transform: scale(1.14); } 100% { transform: scale(1); } }
 /* keep the gentle stats emphasis even when "reduce motion" is on (no movement across the screen) */
 @media (prefers-reduced-motion: reduce) { .st-c .st-ic { transition-duration: .6s !important; } }
+
+/* FAQ: "+" when closed, turns into "×" when open */
+.faq summary::after {
+  content: ""; width: 30px; height: 30px; flex: none; margin: 0 !important;
+  border: 0 !important; border-radius: 8px;
+  background:
+    linear-gradient(var(--accent), var(--accent)) center / 14px 2px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) center / 2px 14px no-repeat,
+    var(--accent-soft);
+  transform: rotate(0deg) !important;
+  transition: transform .3s var(--ease), background-color .3s;
+}
+.faq details[open] summary::after {
+  transform: rotate(45deg) !important;
+  background:
+    linear-gradient(#fff, #fff) center / 14px 2px no-repeat,
+    linear-gradient(#fff, #fff) center / 2px 14px no-repeat,
+    var(--accent);
+}
+
+/* FAQ: square stays still, only the + turns into × */
+.faq summary { position: relative; padding-inline-end: 66px; }
+.faq summary::before {
+  content: ""; position: absolute; inset-inline-end: 22px; top: 50%;
+  width: 30px; height: 30px; margin-top: -15px; border-radius: 8px;
+  background: var(--accent-soft); transition: background-color .3s;
+}
+.faq details[open] summary::before { background: var(--accent); }
+.faq summary::after {
+  position: absolute; inset-inline-end: 22px; top: 50%; margin-top: -15px !important;
+  background:
+    linear-gradient(var(--accent), var(--accent)) center / 14px 2px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) center / 2px 14px no-repeat !important;
+}
+.faq details[open] summary::after {
+  background:
+    linear-gradient(#fff, #fff) center / 14px 2px no-repeat,
+    linear-gradient(#fff, #fff) center / 2px 14px no-repeat !important;
+}
+@media (max-width: 600px) {
+  .faq summary { padding-inline-end: 60px; }
+  .faq summary::before, .faq summary::after { inset-inline-end: 18px; }
+}
+
+/* service pages: long text section */
+.svc-long { background: var(--white); border-top: 1px solid var(--line); }
+.svc-long-wrap { max-width: 860px; }
+.svc-long h2 { font-size: clamp(26px, 3vw, 34px); margin-bottom: 20px; }
+.svc-long p { font-size: 18.5px; line-height: 1.9; color: #3b3e44; margin: 0 0 18px; }
+.svc-long p:first-of-type { font-size: 20px; color: var(--ink); font-weight: 600; }
