@@ -157,6 +157,31 @@
     });
   });
 
+  // Stats count-up (years since founding stay current automatically)
+  var nums = document.querySelectorAll('.st-n [data-to]');
+  nums.forEach(function (el) {
+    var since = +el.getAttribute('data-since');
+    if (since) { var y = new Date().getFullYear() - since; el.setAttribute('data-to', y); el.textContent = y; }
+  });
+  // a number counting up is not motion, so it runs even with reduced-motion
+  if (nums.length && 'IntersectionObserver' in window) {
+    var countIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target, to = +el.getAttribute('data-to'), dur = 1800;
+        var card = el.closest('.st-c'); if (card) card.classList.add('counting');
+        countIO.unobserve(el);
+        var t0 = Date.now();
+        var timer = setInterval(function () {
+          var p = Math.min((Date.now() - t0) / dur, 1);
+          el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3)));
+          if (p >= 1) { clearInterval(timer); if (card) { card.classList.remove('counting'); card.classList.add('counted'); } }
+        }, 30);
+      });
+    }, { threshold: 0.5 });
+    nums.forEach(function (el) { el.textContent = '0'; countIO.observe(el); });
+  }
+
   // Year
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();

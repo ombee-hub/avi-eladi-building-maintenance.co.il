@@ -1576,3 +1576,40 @@ img.svc-ico { width: 56px; height: 56px; margin-bottom: 18px; display: block; }
 
 /* why-us icons are image files (images/why-*.webp, white on the blue section) */
 .why-card img.why-ico { width: 48px; height: 48px; display: block; margin-bottom: 22px; }
+
+/* buildings grouped by city */
+.b-city-title { font-size: clamp(22px, 2.4vw, 28px); margin: 40px 0 18px; }
+.b-intro + .b-city-title { margin-top: 0; }
+.addr-city { font-weight: 800; font-size: 18px; color: var(--accent); margin: 0 0 12px; }
+.addr-chips + .addr-city { margin-top: 26px; }
+
+/* ==========================================================
+   Stats band (home) – like the OMBee "במספרים" strip
+   ========================================================== */
+.stats-band { background: var(--accent-soft); border-block: 1px solid rgba(29, 59, 110, .12); }
+.stats-row { display: grid; grid-template-columns: repeat(4, 1fr); }
+.st-c { display: flex; align-items: center; justify-content: center; gap: 16px; padding: 40px 20px; }
+.st-c + .st-c { border-inline-start: 1px solid rgba(29, 59, 110, .16); }
+.st-ic { width: 52px; height: 52px; flex: none; }
+.st-t { display: flex; flex-direction: column; gap: 6px; }
+.st-n {
+  color: var(--accent); font-size: clamp(34px, 3.4vw, 48px); font-weight: 800; line-height: .95;
+  direction: ltr; display: flex; justify-content: flex-end; letter-spacing: -.02em;
+}
+.st-n i { font-style: normal; }
+.st-l { font-size: 16px; font-weight: 600; color: #374151; }
+@media (max-width: 900px) {
+  .stats-row { grid-template-columns: 1fr 1fr; }
+  .st-c { flex-direction: column; text-align: center; gap: 10px; padding: 28px 12px; }
+  .st-c + .st-c { border-inline-start: none; }
+  .st-n { justify-content: center; }
+  .st-ic { width: 42px; height: 42px; }
+}
+
+/* stats: emphasis while counting + "pop" when done */
+.st-c .st-ic { transition: transform .6s var(--ease); }
+.st-c.counting .st-ic { transform: scale(1.12) rotate(-6deg); }
+.st-c.counted .st-n { animation: st-pop .5s var(--ease); }
+@keyframes st-pop { 0% { transform: scale(1); } 45% { transform: scale(1.14); } 100% { transform: scale(1); } }
+/* keep the gentle stats emphasis even when "reduce motion" is on (no movement across the screen) */
+@media (prefers-reduced-motion: reduce) { .st-c .st-ic { transition-duration: .6s !important; } }
