@@ -1663,3 +1663,14 @@ img.svc-ico { width: 56px; height: 56px; margin-bottom: 18px; display: block; }
 .svc-long h2 { font-size: clamp(26px, 3vw, 34px); margin-bottom: 20px; }
 .svc-long p { font-size: 18.5px; line-height: 1.9; color: #3b3e44; margin: 0 0 18px; }
 .svc-long p:first-of-type { font-size: 20px; color: var(--ink); font-weight: 600; }
+
+/* horizontal logo on phone/tablet header + side menu */
+.brand picture { display: block; }
+@media (max-width: 1060px) {
+  .site-header .brand img { height: 40px; width: auto; }
+}
+.drawer-head img { height: 38px !important; width: auto; }
+
+/* horizontal logo in the header on every screen size */
+.site-header .brand img { height: 48px; width: auto; mix-blend-mode: normal; }
+@media (max-width: 1060px) { .site-header .brand img { height: 40px; } }
